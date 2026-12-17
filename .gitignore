@@ -1,0 +1,14 @@
+# dependencies
+/node_modules
+/bun.lock
+
+# next.js
+/.next
+/out
+/dist
+/next-env.d.ts
+
+# archives
+/lessonhouse.zip
+*.sqlite*
+/.env.local

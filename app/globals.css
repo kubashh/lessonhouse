@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+main {
+  --bg: #f4f5ef;
+  --paper: white;
+  --ink: #172e29;
+  --line: #dde4dd;
+  --accent: #116b54;
+  --sub: #53716a;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100dvh;
+  font:
+    15px/1.5 Arial,
+    sans-serif;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #101917;
+  --paper: #192621;
+  --ink: #eef6eb;
+  --line: #36463e;
+  --accent: #92e7bb;
+  --sub: #aac5b9;
+}
+
+section,
+.hero {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: clamp(16px, 3vw, 32px);
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 60px);
+  letter-spacing: -0.055em;
+  font-weight: 650;
+  line-height: 1.04;
+  margin: 14px 0 32px;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+p {
+  color: var(--sub);
+  margin: 18px 0;
+}
+
+small,
+a {
+  color: var(--accent);
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+}
+
+button,
+input,
+select {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px 15px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+input {
+  width: 100%;
+  margin-top: 5px;
+  min-width: 0;
+}
+
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover {
+  border-color: var(--accent);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.primary,
+.logo {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.logo {
+  padding: 7px 10px;
+  border-radius: 10px;
+}
+
+.date {
+  padding: 10px 0 0;
+  font-size: 13px;
+}
+
+.hero {
+  background: #123d34;
+  color: white;
+  overflow: hidden;
+  padding: 44px;
+}
+
+.hero small,
+.hero p {
+  color: #cef2cf;
+}
+.hero h1 {
+  font-size: clamp(52px, 6vw, 80px);
+}
+
+.art {
+  display: flex;
+  align-items: end;
+  height: 160px;
+  transform: rotate(-12deg) translateY(36px);
+}
+
+i {
+  background: #ceef80;
+  width: 33%;
+  height: 100%;
+  border-radius: 100px 100px 0 0;
+}
+i + i {
+  background: #ffae84;
+  height: 72%;
+}
+i + i + i {
+  background: #93d6bd;
+  height: 125%;
+}
+
+[role="alert"] {
+  color: #e15f47;
+}
